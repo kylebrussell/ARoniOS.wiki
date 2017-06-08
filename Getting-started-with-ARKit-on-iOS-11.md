@@ -22,3 +22,5 @@ Now that you've got a developer account, it's time to get the Xcode 9 beta and i
 From there, click download on the latest Xcode 9 beta:
 
 ![](http://i.imgur.com/B2EU4hb.jpg)
+
+This will download a compressed archive called "Xcode_9_beta.xip" to your Downloads folder.
