@@ -17,4 +17,4 @@ Now that you've got a developer account, it's time to get the Xcode 9 beta and i
 
 [Follow this link](https://developer.apple.com/develop/) to the "Develop" section of Apple's developer site, then click on "Downloads."
 
-![](http://imgur.com/MkJ9I9m)
+[Imgur](http://i.imgur.com/MkJ9I9m.jpg)
