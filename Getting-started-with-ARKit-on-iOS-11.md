@@ -10,3 +10,11 @@ To help others get to experimenting, this guide walks through installing the iOS
 In order to run your experiments on an actual iPhone or iPad, you'll need to register with Apple's developer program. For $99 a year, you'll get access to the latest betas of MacOS, iOS, tvOS, watchOS, and Xcode in addition to the aforementioned ability to run apps you build on your own devices (rather than in a simulator, which doesn't let you do much with AR anyway).
 
 To register, go the the [Apple developer site](https://developer.apple.com), click on the Account button on the top right of the page, and sign in with your Apple ID. If you're not already registered, you should be presented with the option to create an account.
+
+# Get the Xcode 9 beta
+
+Now that you've got a developer account, it's time to get the Xcode 9 beta and iOS 11 SDKs that will let you build ARKit apps.
+
+[Follow this link](https://developer.apple.com/develop/) to the "Develop" section of Apple's developer site, then click on "Downloads."
+
+![](http://imgur.com/MkJ9I9m)
