@@ -15,6 +15,10 @@ To register, go the the [Apple developer site](https://developer.apple.com), cli
 
 Now that you've got a developer account, it's time to get the Xcode 9 beta and iOS 11 SDKs that will let you build ARKit apps.
 
-[Follow this link](https://developer.apple.com/develop/) to the "Develop" section of Apple's developer site, then click on "Downloads."
+[Follow this link](https://developer.apple.com/develop/) to the "Develop" section of Apple's developer site, then click on "Downloads":
 
-[Imgur](http://i.imgur.com/MkJ9I9m.jpg)
+![](http://i.imgur.com/MkJ9I9m.jpg)
+
+From there, click download on the latest Xcode 9 beta:
+
+![](http://i.imgur.com/B2EU4hb.jpg)
