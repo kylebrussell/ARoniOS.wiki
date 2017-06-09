@@ -71,7 +71,7 @@ This will bring you to a page where you can enter a device name and the UDID you
 
 # Building your first ARKit app
 
-Time for the fun part! On your desktop, open the Xcode-beta application you installed in a previous section.It might ask you to install additional components — click Install.
+On your desktop, open the Xcode-beta application you installed in a previous section.It might ask you to install additional components — click Install.
 
 Once Xcode is properly set up, you'll want to start a new project:
 
@@ -109,3 +109,26 @@ On the next screen, select Ad Hoc, then click Next:
 
 On the next screen, which shows Ad Hoc distribution options, you can leave the settings on their defaults and click Next. This will bring you to a screen saying your app needs to be re-signed. Leave the "Automatically manage signing" setting checked and again click Next.
 
+Xcode will take a minute or two to package the app for export, while showing a spinning loading icon. Once it's done, Xcode will show one last prompt reviewing your Team/Certificate/Profile/Entitlements — now you can click Export and choose a place for the now-packaged app to save to. Again, doesn't really matter where, as long as you can remember the location for the next step.
+
+# Put your app on your testing device
+
+Now that your archive has been saved, we're going to put it on your testing device. On the task bar, click on Window -> Devices and Simulators:
+
+![](http://i.imgur.com/fu9JWqW.png)
+
+This will open a new window showing your testing device. Click on the plus icon the lower left hand corner:
+
+![](http://i.imgur.com/G5eFCfj.png)
+
+This will bring up a prompt to select an app — navigate to where you saved your app archive, click into it, and choose the file that ends in .ipa:
+
+![](http://i.imgur.com/u2S52s1.png)
+
+That should put the app on your device for testing. The device window should now list the app under Installed Apps:
+
+![](blob:http://imgur.com/c03d193b-67df-4e9f-bb51-f73a285e6c13)
+
+On your iPhone or iPad, you should find an app with a wireframe icon. When you run it, it will project a jet in your environment, which you can walk around and it will generally stay locked in place:
+
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Impressed with how well ARKit maps objects to your environment. And easy to get started! <a href="https://t.co/0am5dXlXui">pic.twitter.com/0am5dXlXui</a></p>&mdash; Kyle Russell (@kylebrussell) <a href="https://twitter.com/kylebrussell/status/871923454131421184">June 6, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
