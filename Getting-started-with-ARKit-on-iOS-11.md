@@ -86,3 +86,20 @@ You'll then see the following screen. Since this is the first time you're settin
 ![](http://i.imgur.com/4D2xuTx.png)
 
 Xcode will ask you to save the project someone on your Mac. It doesn't really matter where it goes, but it's probably a good idea to put it somewhere where you'll remember the location. I'm assuming this isn't going to be the project you iterate on as you build more complete AR apps/games, so feel free to uncheck the box to create a Git repository.
+
+Once the project is created, plug in your development device and click on the dropdown menu in the upper left hand corner. Scroll to the top of the list, where your device should be:
+
+![](http://i.imgur.com/5rVgfz0.png)
+
+Almost there — now we're going to build the template app so it will run on our device. On your task bar (with Xcode as the active app), click Product -> Build For -> Running:
+
+![](http://i.imgur.com/V1iAX9h.png)
+
+Once we've built the project, we have to archive it. On the task bar, click Product -> Archive:
+
+![](http://i.imgur.com/fMz2dZX.png)
+
+This will open a new, mostly blank window. On the right sidebar, click Export:
+
+![](http://i.imgur.com/eg3u4Ho.png)
+
