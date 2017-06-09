@@ -49,13 +49,16 @@ Click on the phone/tablet icon below:
 
 ![](http://i.imgur.com/9OnAAmT.png)
 
+Click on the third row highlighted below. It will alternate between several numbers, one of which is your device's UDID. When that's shown, click and copy it.
+
+![](http://i.imgur.com/SxO6Ghm.png)
+
 # Register your device with your Apple developer account
 
-Back on our Mac, we're going to return to [https://developer.apple.com](Apple's developer site)and click on the "Account" button. 
+Back on our browser, we're going to return to [https://developer.apple.com](Apple's developer site)and click on the "Account" button. 
 
 After logging in, you should see a page that says your name at the top. Below that should be two big buttons — click on the one to the left, titled "Certificates, Identifiers, and Profiles."
 
 On the sidebar to the left, click on the "All" button in the Devices section:
 
 ![](http://i.imgur.com/Fqrpg7X.png)
-
