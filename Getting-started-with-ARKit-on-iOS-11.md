@@ -62,3 +62,26 @@ After logging in, you should see a page that says your name at the top. Below th
 On the sidebar to the left, click on the "All" button in the Devices section:
 
 ![](http://i.imgur.com/Fqrpg7X.png)
+
+This should bring you to a mostly blank page. Click on the plus icon in the upper right hand corner:
+
+![](http://i.imgur.com/J2nRj84.png)
+
+This will bring you to a page where you can enter a device name and the UDID you copied from iTunes in the section above. This will allow you to run apps you build in Xcode on this device.
+
+# Building your first ARKit app
+
+Time for the fun part! On your desktop, open the Xcode-beta application you installed in a previous section.It might ask you to install additional components — click Install.
+
+Once Xcode is properly set up, you'll want to start a new project:
+
+![](http://i.imgur.com/1gjmfvB.png)
+
+Then click on the Augmented Reality template and click next:
+
+![](http://i.imgur.com/xDxduPj.png)
+
+You'll then see the following screen. Since this is the first time you're setting up Xcode, you'll need to click on the button next to Team and log in with your Apple ID. Then, click the drop down next to Team and choose your name. You can put anything in the Product Name and Organization Identifier fields for now. When the page is filled in as below, click Next:
+
+![](http://i.imgur.com/4D2xuTx.png)
+
