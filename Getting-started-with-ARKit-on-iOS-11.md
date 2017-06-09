@@ -43,6 +43,12 @@ Tap on the General icon, then Software Update. After a few seconds, it should sh
 
 If it does, make sure you've backed up your device recently, plug it in to charge, click the Install button, and let it do it's thing.
 
+Once your device has restarted and you've re-entered your passcode, connect it to your Mac with a Lightning cable and open iTunes.
+
+Click on the phone/tablet icon below:
+
+![](http://i.imgur.com/9OnAAmT.png)
+
 # Register your device with your Apple developer account
 
 Back on our Mac, we're going to return to [https://developer.apple.com](Apple's developer site)and click on the "Account" button. 
