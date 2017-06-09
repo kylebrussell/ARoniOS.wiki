@@ -35,4 +35,4 @@ A warning, however — beta operating systems aren't intended for broad use for 
 
 On your iPhone or iPad, you're going to again [follow this link](https://developer.apple.com/develop/) to the "Develop" section of Apple's site. Again, tap on the "Downloads" section, log in, and tap download on the iOS 11 beta:
 
-![](http://i.imgur.com/VfSPwDN.png)
+![](http://i.imgur.com/0yH9OmX.png)
