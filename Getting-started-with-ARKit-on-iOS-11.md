@@ -55,7 +55,7 @@ Click on the third row highlighted below. It will alternate between several numb
 
 # Register your device with your Apple developer account
 
-Back on our browser, we're going to return to [https://developer.apple.com](Apple's developer site) and click on the "Account" button. 
+Back on our browser, we're going to return to [Apple's developer site](https://developer.apple.com) and click on the "Account" button. 
 
 After logging in, you should see a page that says your name at the top. Below that should be two big buttons — click on the one to the left, titled "Certificates, Identifiers, and Profiles."
 
