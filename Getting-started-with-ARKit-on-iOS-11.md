@@ -85,3 +85,4 @@ You'll then see the following screen. Since this is the first time you're settin
 
 ![](http://i.imgur.com/4D2xuTx.png)
 
+Xcode will ask you to save the project someone on your Mac. It doesn't really matter where it goes, but it's probably a good idea to put it somewhere where you'll remember the location. I'm assuming this isn't going to be the project you iterate on as you build more complete AR apps/games, so feel free to uncheck the box to create a Git repository.
