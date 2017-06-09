@@ -127,6 +127,6 @@ This will bring up a prompt to select an app — navigate to where you saved you
 
 That should put the app on your device for testing. The device window should now list the app under Installed Apps:
 
-![](blob:http://imgur.com/c03d193b-67df-4e9f-bb51-f73a285e6c13)
+![](http://i.imgur.com/9Qo2oip.png)
 
 On your iPhone or iPad, you should find an app with a wireframe icon. When you run it, it will project a jet in your environment, which you can walk around and it will [generally stay locked in place](https://twitter.com/kylebrussell/status/871923454131421184).
