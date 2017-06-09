@@ -9,7 +9,7 @@ To help others get to experimenting, this guide walks through installing the iOS
 
 In order to run your experiments on an actual iPhone or iPad, you'll need to register with Apple's developer program. For $99 a year, you'll get access to the latest betas of MacOS, iOS, tvOS, watchOS, and Xcode in addition to the aforementioned ability to run apps you build on your own devices (rather than in a simulator, which doesn't let you do much with AR anyway).
 
-To register, go the the [Apple developer site](https://developer.apple.com), click on the Account button on the top right of the page, and sign in with your Apple ID. If you're not already registered, you should be presented with the option to create an account.
+To register, go the the [Apple developer site](https://developer.apple.com), click on the "Account" button on the top right of the page, and sign in with your Apple ID. If you're not already registered, you should be presented with the option to create an account.
 
 # Get the Xcode 9 beta
 
@@ -36,3 +36,20 @@ A warning, however — beta operating systems aren't intended for broad use for 
 On your iPhone or iPad, you're going to again [follow this link](https://developer.apple.com/develop/) to the "Develop" section of Apple's site. Again, tap on the "Downloads" section, log in, and tap download on the iOS 11 beta:
 
 ![](http://i.imgur.com/0yH9OmX.png)
+
+This will bring up a prompt to install a certificate on your device that will tell Apple that you want to install beta software. Agree/accept the prompts, and when it's done press the home button to return to your device's home screen and go to the Settings app.
+
+Tap on the General icon, then Software Update. After a few seconds, it should show the option to install the iOS 11 beta — though sometimes it doesn't present the option on the first try.
+
+If it does, make sure you've backed up your device recently, plug it in to charge, click the Install button, and let it do it's thing.
+
+# Register your device with your Apple developer account
+
+Back on our Mac, we're going to return to [https://developer.apple.com](Apple's developer site)and click on the "Account" button. 
+
+After logging in, you should see a page that says your name at the top. Below that should be two big buttons — click on the one to the left, titled "Certificates, Identifiers, and Profiles."
+
+On the sidebar to the left, click on the "All" button in the Devices section:
+
+![](http://i.imgur.com/Fqrpg7X.png)
+
