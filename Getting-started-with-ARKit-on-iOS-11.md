@@ -129,6 +129,4 @@ That should put the app on your device for testing. The device window should now
 
 ![](blob:http://imgur.com/c03d193b-67df-4e9f-bb51-f73a285e6c13)
 
-On your iPhone or iPad, you should find an app with a wireframe icon. When you run it, it will project a jet in your environment, which you can walk around and it will generally stay locked in place:
-
-<blockquote class="twitter-video" data-lang="en"><p lang="en" dir="ltr">Impressed with how well ARKit maps objects to your environment. And easy to get started! <a href="https://t.co/0am5dXlXui">pic.twitter.com/0am5dXlXui</a></p>&mdash; Kyle Russell (@kylebrussell) <a href="https://twitter.com/kylebrussell/status/871923454131421184">June 6, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+On your iPhone or iPad, you should find an app with a wireframe icon. When you run it, it will project a jet in your environment, which you can walk around and it will [generally stay locked in place](https://twitter.com/kylebrussell/status/871923454131421184).
