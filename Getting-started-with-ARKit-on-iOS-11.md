@@ -103,3 +103,9 @@ This will open a new, mostly blank window. On the right sidebar, click Export:
 
 ![](http://i.imgur.com/eg3u4Ho.png)
 
+On the next screen, select Ad Hoc, then click Next:
+
+![](http://i.imgur.com/LFjnjUU.png)
+
+On the next screen, which shows Ad Hoc distribution options, you can leave the settings on their defaults and click Next. This will bring you to a screen saying your app needs to be re-signed. Leave the "Automatically manage signing" setting checked and again click Next.
+
